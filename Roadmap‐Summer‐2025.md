@@ -1,5 +1,7 @@
 # The HPyX Roadmap Summer 2025
 
+Project timeline: June - August 2025
+
 The following is a roadmap for HPyX development to enable Python access for [HPX C++ Library](https://hpx.stellar-group.org/).
 This roadmap is a way to keep track of the scope of the project and it may change based on any discoveries along the way.
 Some tasks may be labeled as "investigations" or "explorations", these will be more of a side task that a developer would do,
