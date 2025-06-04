@@ -41,6 +41,7 @@ The following milestones have been laid out to capture the tasks to meet the goa
      - `reduce`
 - [ ] Create some linear algebra functions in Python that uses the parallel algorithms that HPX offers,
 such as matrix multiplication, "dot product".
+- [ ] Ensure parallel algorithms works with numpy arrays and other python data structures (lists, sets, etc)
 
 ### Testing & Validation Framework
 - [ ] Develop comprehensive unit test suite for all Python bindings
