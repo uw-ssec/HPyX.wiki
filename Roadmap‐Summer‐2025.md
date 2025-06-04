@@ -5,15 +5,6 @@ This roadmap is a way to keep track of the scope of the project and it may chang
 Some tasks may be labeled as "investigations" or "explorations", these will be more of a side task that a developer would do,
 which can result in a scope or design changes. 
 
-Legend of annotations:
-
-Symbol | Description
--------| -----------
-🔴     | To-Do
-🏃     | On-going
-✅     | Completed
-💪     | Stretch goal
-
 ## Epic: Core HPyX Python Binding and setup
 
 For this chunk of work for HPyX our primary goals are
@@ -31,9 +22,9 @@ Some [examples](https://github.com/rtohid/HPyX/tree/draft_apis) can be found in 
 The following milestones have been laid out to capture the tasks to meet the goals above
 
 ### Foundation & Architecture
-- [X] Set up project structure, build system, and CI/CD pipeline
+- [ ] Set up project structure, build system, and CI/CD pipeline
 - [ ] Establish coding standards and documentation framework
-- [ ] 🏃 Develop an architecture for Python Binding
+- [ ] Develop an architecture for Python Binding
 
 ### Core HPX Runtime Bindings
 - [ ] Bind HPX runtime initialization and finalization functions
@@ -48,7 +39,7 @@ The following milestones have been laid out to capture the tasks to meet the goa
      - `for_loop`
      - `transform`
      - `reduce`
-- [ ] 🏃 Create some linear algebra functions in Python that uses the parallel algorithms that HPX offers,
+- [ ] Create some linear algebra functions in Python that uses the parallel algorithms that HPX offers,
 such as matrix multiplication, "dot product".
 
 ### Testing & Validation Framework
