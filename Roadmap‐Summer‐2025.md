@@ -25,7 +25,7 @@ The following milestones have been laid out to capture the tasks to meet the goa
 
 ### Foundation & Architecture
 - [ ] Set up project structure, build system, and CI/CD pipeline
-- [ ] Establish coding standards and documentation framework
+- [ ] Establish coding standards and documentation workflow and automated tooling
 - [ ] Develop an architecture for Python Binding
 
 ### Core HPX Runtime Bindings
@@ -33,8 +33,8 @@ The following milestones have been laid out to capture the tasks to meet the goa
 - [ ] Expose HPX thread management and execution contexts to Python
 
 ### Asynchronous Programming Model
-- [ ] Bind HPX future function
-- [ ] Bind HPX dataflow programming in Python
+- [ ] Bind HPX `async` function
+- [ ] Bind HPX `dataflow` programming in Python
 
 ### Parallel Algorithms & Execution Policies
 - [ ] Bind HPX parallel algorithms
@@ -51,7 +51,7 @@ such as matrix multiplication, "dot product".
 
 ### Documentation & Developer Experience
 - [ ] Write comprehensive API documentation with examples
-- [ ] Develop migration guide from pure HPX to HPyX
+- [ ] Develop usage guide for HPyX for Python developers
 
 ### Packaging & Distribution
 - [ ] Implement cross-platform build system (Linux, macOS, Windows)
