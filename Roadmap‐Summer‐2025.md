@@ -24,7 +24,7 @@ Some [examples](https://github.com/rtohid/HPyX/tree/draft_apis) can be found in 
 The following milestones have been laid out to capture the tasks to meet the goals above
 
 ### Foundation & Architecture
-- [ ] Set up project structure, build system, and CI/CD pipeline
+- [X] Set up project structure, build system, and CI/CD pipeline https://github.com/uw-ssec/HPyX/issues/2
 - [ ] Establish coding standards and documentation workflow and automated tooling
 - [ ] Develop an architecture for Python Binding
 
