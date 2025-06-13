@@ -40,6 +40,8 @@ The following milestones have been laid out to capture the tasks to meet the goa
      - `for_loop`
      - `transform`
      - `reduce`
+     - `sort`
+     - `for_each`
 - [ ] Ensure parallel algorithms works with numpy arrays and other python data structures (lists, sets, etc)
 
 ### Testing & Validation Framework
