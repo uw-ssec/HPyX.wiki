@@ -45,8 +45,8 @@ The following milestones have been laid out to capture the tasks to meet the goa
 - [ ] Ensure parallel algorithms works with numpy arrays and other python data structures (lists, sets, etc)
 
 ### Testing & Validation Framework
-- [ ] Develop comprehensive unit test suite for all Python bindings
-- [ ] Implement performance benchmarking suite
+- [ ] Develop comprehensive unit test suite for all Python bindings (Include in actions)
+- [ ] Implement performance benchmarking suite (Include in actions)
 
 ### Documentation & Developer Experience
 - [ ] Write comprehensive API documentation with examples
