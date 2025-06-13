@@ -34,15 +34,12 @@ The following milestones have been laid out to capture the tasks to meet the goa
 
 ### Asynchronous Programming Model
 - [ ] Bind HPX `async` function
-- [ ] Bind HPX `dataflow` programming in Python
 
 ### Parallel Algorithms & Execution Policies
 - [ ] Bind HPX parallel algorithms
      - `for_loop`
      - `transform`
      - `reduce`
-- [ ] Create some linear algebra functions in Python that uses the parallel algorithms that HPX offers,
-such as matrix multiplication, "dot product".
 - [ ] Ensure parallel algorithms works with numpy arrays and other python data structures (lists, sets, etc)
 
 ### Testing & Validation Framework
@@ -60,8 +57,7 @@ such as matrix multiplication, "dot product".
 - [ ] Create conda-forge recipe for easy installation
 
 ### Community Engagement
-- [ ] Create Zenodo for the package. 
-- [ ] Submit a tutorial for Supercomputing 2025
+- [ ] Create Zenodo for the package
 
 
 
