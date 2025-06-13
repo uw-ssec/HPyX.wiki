@@ -1,4 +1,4 @@
-# The HPyX Roadmap Summer 2025
+# The HPyX Roadmap SSEC Round 1 2025
 
 Project timeline: **April - July 2025**
 
